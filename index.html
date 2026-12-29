@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+  <title>Voxel Island</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <header class="topbar">
+    <div class="brand"><span class="cube-logo"></span><b>VOXEL ISLAND</b></div>
+    <div class="status-pill"><span id="phaseIcon">☀</span><span id="phaseText">DAYLIGHT</span><span class="divider"></span><span id="clock">12:00</span></div>
+  </header>
+
+  <aside class="quest-card">
+    <div class="quest-label">EXPLORE THE ISLAND</div>
+    <div class="quest-row"><div class="quest-icon">🏝️</div><div><b>Discovery</b><span id="discoverText">Find the cabin</span></div></div>
+  </aside>
+
+  <div id="toast" class="toast">A fresh island awaits</div>
+
+  <div class="hotbar" id="hotbar">
+    <button class="slot active" data-block="grass"><span class="block grass"></span><small>1</small></button>
+    <button class="slot" data-block="dirt"><span class="block dirt"></span><small>2</small></button>
+    <button class="slot" data-block="stone"><span class="block stone"></span><small>3</small></button>
+    <button class="slot" data-block="wood"><span class="block wood"></span><small>4</small></button>
+    <button class="slot" data-block="leaf"><span class="block leaf"></span><small>5</small></button>
+  </div>
+
+  <div class="crosshair"><i></i><i></i></div>
+
+  <div class="touch-controls">
+    <div id="joystick" class="joystick"><div id="stick" class="stick"></div></div>
+    <div class="action-cluster">
+      <button id="placeBtn" class="action place">+</button>
+      <button id="breakBtn" class="action break">−</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
